@@ -1,0 +1,14 @@
+{
+  "bounty": "One Sentence to Grow AgentQuest",
+  "bounty_url": "https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750",
+  "account": "@keen-panda-15-8214",
+  "repo": "https://github.com/gvbh520/agentquest-one-sentence-streak-badge",
+  "main_py_commit": "52d52e61938e2e3e2943c3982d431b333977a432",
+  "session_files": ["SESSION.md"],
+  "token_usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "note": "未知/未提供：没有模型方返回的用量数据，不填数字，不编造时间或工具输出。"
+  },
+  "note": "SESSION.md 由实际操作步骤整理而成；浏览器会话本身没有可导出的、带模型方返回 token 用量的会话文件。"
+}
